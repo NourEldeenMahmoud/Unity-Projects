@@ -21,10 +21,10 @@ A collection of games built with Unity 6, covering a range of mechanics and genr
 
 | Project | Genre | Demo |
 |---|---|---|
+| Sharp Shooter | Shooter / Aim Trainer | [Watch](https://drive.google.com/file/d/1fluc77NR5tFM_pm8rI1pb0MfkGeApM4K/view) |
+| Royal Run | Endless Runner | [Watch](https://drive.google.com/file/d/1UckEHDHH9Nt5keMtg2K2I3kp-8buc8SV/view) |
 | Astro Rocket | Physics / Flight | [Watch](https://drive.google.com/file/d/1ixq6AFjrWRsQ48Vyxb_evN56sg4NFgoe/view) |
 | Galaxy Strike | 2D Space Shooter | [Watch](https://drive.google.com/file/d/14cPKmhhtubg_yIFaGX1stxRyxoshNWAb/view) |
-| Royal Run | Endless Runner | [Watch](https://drive.google.com/file/d/1UckEHDHH9Nt5keMtg2K2I3kp-8buc8SV/view) |
-| Sharp Shooter | Shooter / Aim Trainer | [Watch](https://drive.google.com/file/d/1fluc77NR5tFM_pm8rI1pb0MfkGeApM4K/view) |
 
 ---
 
